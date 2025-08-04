@@ -1,0 +1,257 @@
+/* Reset and Base */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background-color: #ECEFF1;
+}
+
+.App {
+   max-width: 100%;
+   background-color: #ECEFF1;
+}
+
+/* Navbar */
+ul {
+   display: flex;
+   list-style: none;
+   flex-direction: row;
+   justify-content: space-evenly;
+}
+
+.nav-item p {
+   cursor: pointer;
+   font-size: 15px;
+   margin-top: 2px;
+   color: #455A64;
+}
+
+.nav-item p:hover {
+   color: #FF7043;
+}
+
+/* Home Page */
+.home-container {
+   width: 100vw;
+   height: 88vh;
+   display: flex;
+   background: linear-gradient(135deg, #E3F2FD, #F1F8E9);
+}
+
+.left-side,
+.right-side {
+   width: 50%;
+   height: 100%;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+.left-side img {
+   width: 100%;
+   max-width: 500px;
+   height: auto;
+}
+
+.right-side {
+   background-color: #ffffff;
+   padding: 20px;
+   text-align: center;
+}
+
+span {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.f-letter {
+   font-size: 2.5em;
+   font-weight: bold;
+   color: #263238;
+}
+
+.s-letter {
+   font-size: 1.3em;
+   color: #546E7A;
+}
+
+.t-letter {
+   font-size: 1.1em;
+   color: #78909C;
+}
+
+.register {
+   border-radius: 25px;
+   background-color: #0097A7;
+   color: white;
+   padding: 12px 25px;
+   border: none;
+   font-size: 16px;
+   margin-top: 20px;
+   transition: background-color 0.3s ease;
+}
+
+.register:hover {
+   background-color: #00796B;
+}
+
+/* Forms and Containers */
+.container {
+   margin: 10px;
+}
+
+.container .form {
+   height: 100%;
+   width: auto;
+}
+
+.data {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border: 1px solid #CFD8DC;
+   background-color: #FAFAFA;
+}
+
+/* Complaint Box */
+.complaint-box {
+   position: relative;
+   margin-top: 10px;
+   width: 100%;
+   height: auto;
+}
+
+.compliant-form {
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   transform: translate(-50%, -50%);
+   padding: 15px;
+   border-radius: 8px;
+   background-color: #ffffff;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Chat */
+.grid-container {
+   display: grid;
+   grid-template-columns: 4fr 1fr;
+   gap: 2rem;
+}
+
+.chat-container {
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+   background-color: #ECEFF1;
+   border-radius: 8px;
+   padding: 10px;
+}
+
+.chat-container h1 {
+   font-size: 22px;
+   text-align: center;
+   margin-bottom: 20px;
+   color: #263238;
+}
+
+.message-window {
+   flex: 1;
+   overflow-x: auto;
+   padding: 10px;
+   width: 100%;
+   max-height: 200px;
+   background-color: #FAFAFA;
+   border: 1px solid #B0BEC5;
+   border-radius: 5px;
+}
+
+.message {
+   background-color: #CFD8DC;
+   padding: 8px;
+   margin-bottom: 10px;
+   border-radius: 4px;
+}
+
+.input-container {
+   display: flex;
+   align-items: center;
+   padding: 12px;
+}
+
+.input-container textarea {
+   width: 25px;
+   flex: 1;
+   padding: 8px;
+   margin-right: 5px;
+   border: 1px solid #B0BEC5;
+   border-radius: 5px;
+   background-color: #FFFFFF;
+   font-size: 14px;
+}
+
+.input-container button {
+   padding: 6px 12px;
+   color: white;
+   font-size: 13px;
+   border: none;
+   border-radius: 15px;
+   background-color: #00796B;
+}
+
+.input-container button:hover {
+   background-color: #004D40;
+}
+
+/* Accordion & Admin Area */
+.accordian,
+.body {
+   min-height: 70vh;
+   background-color: #FAFAFA;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+   .home-container {
+      flex-direction: column;
+      height: auto;
+   }
+
+   .left-side,
+   .right-side {
+      width: 100%;
+      padding: 20px;
+   }
+
+   .left-side img {
+      width: 100%;
+      height: auto;
+   }
+
+   .register {
+      font-size: 14px;
+      padding: 10px 20px;
+   }
+}
+
+@media screen and (max-width: 480px) {
+   .chat-container {
+      height: auto;
+   }
+
+   .f-letter {
+      font-size: 2em;
+   }
+
+   .s-letter {
+      font-size: 1.1em;
+   }
+
+   .t-letter {
+      font-size: 1em;
+   }
+}
